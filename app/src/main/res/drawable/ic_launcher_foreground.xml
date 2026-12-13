@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Academic Mortarboard Top / Apex Vertex Diamond -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,26 L72,35 L54,44 L36,35 Z" />
+    <!-- Dynamic Vertex Left Wing -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M32,40 L44,40 L54,68 L48,74 L24,46 Z" />
+    <!-- Dynamic Vertex Right Wing -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M76,40 L64,40 L54,68 L60,74 L84,46 Z" />
+    <!-- Central Peak / Pinnacle Core -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 L60,60 L54,78 L48,60 Z" />
+    <!-- Small star / spark at apex -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M54,22 L55.5,24.5 L58,25 L55.5,25.5 L54,28 L52.5,25.5 L50,25 L52.5,24.5 Z" />
+</vector>
+

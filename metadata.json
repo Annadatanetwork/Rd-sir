@@ -1,0 +1,7 @@
+{
+  "name": "Vertex Academy",
+  "description": "Student-focused EdTech platform designed around Learn • Practice • Improve, featuring courses, video lessons, DPPs, doubt solving, and learning gamification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
